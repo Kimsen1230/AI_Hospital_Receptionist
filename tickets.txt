@@ -1,0 +1,377 @@
+==============================
+TICKET DETAILS
+==============================
+
+Ticket ID       : TCKT-1001
+User ID         : U001
+User Name       : Rahul
+Status          : Open
+Disease         : Fever
+Priority        : High
+Created Date    : 2024-11-12
+
+Description:
+The patient Rahul reports a high-grade fever accompanied by severe headache
+for the past three days. Symptoms worsen during nighttime and are associated
+with weakness and mild dehydration. Immediate medical evaluation and fever
+management are advised to prevent complications.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1002
+User ID         : U002
+User Name       : Ana
+Status          : Closed
+Disease         : Diabetes
+Priority        : Medium
+Created Date    : 2024-10-05
+
+Description:
+The patient Ana was previously experiencing unstable blood sugar levels.
+After medication adjustment and dietary control, glucose levels have stabilized.
+The condition is currently under control and the ticket has been successfully
+closed after medical confirmation.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1003
+User ID         : U003
+User Name       : Aisha
+Status          : Open
+Disease         : Diabetes
+Priority        : High
+Created Date    : 2024-11-20
+
+Description:
+Aisha reports irregular blood glucose levels along with persistent fatigue and
+frequent thirst. Symptoms have been ongoing for several weeks. Further
+diagnostic testing and continuous glucose monitoring are recommended to
+optimize treatment.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1004
+User ID         : U004
+User Name       : Arjun
+Status          : Ongoing
+Disease         : Hypertension
+Priority        : Medium
+Created Date    : 2024-11-18
+
+Description:
+Arjun has been diagnosed with elevated blood pressure readings during multiple
+clinical visits. Despite ongoing medication, blood pressure remains higher than
+normal. Lifestyle factors such as stress and dietary habits may be contributing
+to the condition, and monitoring is currently ongoing.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1005
+User ID         : U005
+User Name       : Meena
+Status          : Open
+Disease         : Fever
+Priority        : Low
+Created Date    : 2024-11-22
+
+Description:
+Meena reports mild viral fever accompanied by cold symptoms and body aches.
+The fever is intermittent and responds well to basic medication. Rest, hydration,
+and symptom observation have been advised while keeping the ticket open
+for follow-up.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1006
+User ID         : U006
+User Name       : Ashley
+Status          : Closed
+Disease         : Fever
+Priority        : Low
+Created Date    : 2024-09-15
+
+Description:
+Ashley experienced fever and general weakness which resolved after adequate
+rest and prescribed medication. The patient has fully recovered with no
+recurring symptoms, and the case has been officially closed.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1007
+User ID         : U007
+User Name       : John
+Status          : Open
+Disease         : Diabetes
+Priority        : High
+Created Date    : 2024-11-25
+
+Description:
+John reports increased thirst, frequent urination, and unexplained fatigue.
+These symptoms suggest poorly controlled blood glucose levels. Immediate
+medical attention and treatment adjustment are recommended due to the
+high priority of the case.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1008
+User ID         : U008
+User Name       : Riana
+Status          : Closed
+Disease         : Hypertension
+Priority        : Medium
+Created Date    : 2024-08-30
+
+Description:
+Riana previously had elevated blood pressure levels which are now under control
+following a revised medication plan. Regular monitoring and lifestyle changes
+have resulted in stable readings, and the ticket has been closed after review.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1009
+User ID         : U009
+User Name       : Sana
+Status          : Ongoing
+Disease         : Diabetes
+Priority        : High
+Created Date    : 2024-11-27
+
+Description:
+Sana experiences fluctuating blood glucose levels accompanied by dizziness
+and occasional weakness. Ongoing monitoring and further diagnostic evaluation
+are in progress to determine the most effective treatment approach.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1010
+User ID         : U010
+User Name       : Rachel
+Status          : Open
+Disease         : Fever
+Priority        : Medium
+Created Date    : 2024-11-29
+
+Description:
+Rachel reports recurring episodes of fever primarily during the evening hours.
+Symptoms are moderate in intensity and have persisted for several days.
+Further observation and supportive care have been recommended while
+keeping the ticket open.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1011
+User ID         : U011
+User Name       : Imran
+Status          : Open
+Disease         : Heart Disease
+Priority        : High
+Created Date    : 2024-12-01
+
+Description:
+Imran reports chest discomfort and shortness of breath during physical activity.
+Immediate cardiology evaluation is recommended to assess risk and determine
+appropriate treatment.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1012
+User ID         : U012
+User Name       : Priya
+Status          : Ongoing
+Disease         : Migraine
+Priority        : Medium
+Created Date    : 2024-12-02
+
+Description:
+Priya experiences recurrent severe headaches accompanied by nausea and light
+sensitivity. Ongoing monitoring and preventive medication adjustment are
+in progress.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1013
+User ID         : U013
+User Name       : Rohit
+Status          : Closed
+Disease         : Arthritis
+Priority        : Low
+Created Date    : 2024-10-18
+
+Description:
+Rohit experienced joint pain which has improved after physiotherapy and
+medication. The ticket is closed as the condition is under control.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1014
+User ID         : U014
+User Name       : Nisha
+Status          : Open
+Disease         : Knee Pain
+Priority        : Medium
+Created Date    : 2024-12-03
+
+Description:
+Nisha reports persistent knee pain while walking and climbing stairs.
+Further evaluation and physiotherapy sessions are recommended to manage
+the condition.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1015
+User ID         : U015
+User Name       : Farah
+Status          : Ongoing
+Disease         : Pregnancy Care
+Priority        : High
+Created Date    : 2024-12-04
+
+Description:
+Farah is attending regular antenatal checkups with mild complications noted.
+Close monitoring and routine tests are being conducted to ensure maternal
+and fetal health.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1016
+User ID         : U016
+User Name       : Vikram
+Status          : Closed
+Disease         : PCOS
+Priority        : Medium
+Created Date    : 2024-09-22
+
+Description:
+Vikram's hormonal levels have improved after treatment and lifestyle modification.
+The ticket is closed after follow-up and monitoring results are satisfactory.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1017
+User ID         : U017
+User Name       : Neha
+Status          : Open
+Disease         : Epilepsy
+Priority        : High
+Created Date    : 2024-12-05
+
+Description:
+Neha has recurring seizures despite ongoing medication. Continuous monitoring
+and specialist consultation are required to manage her condition effectively.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1018
+User ID         : U018
+User Name       : Aman
+Status          : Ongoing
+Disease         : Asthma
+Priority        : Medium
+Created Date    : 2024-12-06
+
+Description:
+Aman reports breathing difficulty during cold weather. Pulmonology consultation
+and ongoing preventive treatment are in progress.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1019
+User ID         : U019
+User Name       : Shreya
+Status          : Open
+Disease         : Gastritis
+Priority        : Low
+Created Date    : 2024-12-07
+
+Description:
+Shreya experiences abdominal discomfort and acidity after meals. Dietary
+adjustments and antacids are advised. Follow-up monitoring is recommended.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1020
+User ID         : U020
+User Name       : Karan
+Status          : Closed
+Disease         : Heart Disease
+Priority        : Medium
+Created Date    : 2024-10-10
+
+Description:
+Karan is recovering after angioplasty. Cardiology follow-up and lifestyle
+management have been completed, and the ticket is officially closed.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1021
+User ID         : U021
+User Name       : Pooja
+Status          : Ongoing
+Disease         : Diabetes
+Priority        : High
+Created Date    : 2024-12-08
+
+Description:
+Pooja has elevated HbA1c levels requiring insulin adjustment. Continuous
+monitoring and dietary control are being implemented to stabilize her condition.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1022
+User ID         : U022
+User Name       : Sameer
+Status          : Open
+Disease         : Hypertension
+Priority        : Medium
+Created Date    : 2024-12-09
+
+Description:
+Sameer reports irregular blood pressure readings at home. Lifestyle modifications
+and ongoing medication are in progress to control hypertension.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1023
+User ID         : U023
+User Name       : Anita
+Status          : Closed
+Disease         : Migraine
+Priority        : Low
+Created Date    : 2024-11-01
+
+Description:
+Anita's migraine episodes have reduced after preventive medication. The ticket
+is closed after successful management.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1024
+User ID         : U024
+User Name       : Dev
+Status          : Open
+Disease         : Knee Pain
+Priority        : High
+Created Date    : 2024-12-10
+
+Description:
+Dev has severe knee injury after a sports accident. Orthopedic consultation
+and treatment planning are ongoing to ensure proper recovery.
+
+--------------------------------------------
+
+Ticket ID       : TCKT-1025
+User ID         : U025
+User Name       : Lina
+Status          : Ongoing
+Disease         : Pregnancy Care
+Priority        : Medium
+Created Date    : 2024-12-11
+
+Description:
+Lina is attending routine pregnancy monitoring and ultrasound follow-up.
+Ongoing tests and observations are being conducted to track maternal
+and fetal health.
+
+==============================
+END OF FILE
+==============================

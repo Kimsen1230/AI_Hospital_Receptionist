@@ -1,0 +1,55 @@
+Hospital Doctor Directory
+
+1. Dr. Sarah Williams
+Specialization: Endocrinologist
+Diseases Treated: Diabetes Type 1, Diabetes Type 2, Hormonal Disorders
+OPD Timing: Monday to Friday, 3:00 PM – 6:00 PM
+Experience: 12 years
+
+2. Dr. Michael Chen
+Specialization: Cardiologist
+Diseases Treated: Heart Disease, Hypertension, Arrhythmia
+OPD Timing: Monday, Wednesday, Friday, 10:00 AM – 1:00 PM
+Experience: 15 years
+
+3. Dr. Emma Rodriguez
+Specialization: Orthopedic Surgeon
+Diseases Treated: Knee Pain, Arthritis, Sports Injuries, Fractures
+OPD Timing: Tuesday, Thursday, Saturday, 11:00 AM – 2:00 PM
+Experience: 10 years
+
+4. Dr. Ahmed Al-Farsi
+Specialization: General Physician
+Diseases Treated: Fever, Infection, Diabetes, Respiratory Illness, Hypertension
+OPD Timing: Daily, 9:00 AM – 12:00 PM
+Experience: 8 years
+
+5. Dr. Daniel Thompson
+Specialization: Neurologist
+Diseases Treated: Migraine, Epilepsy, Stroke, Parkinson’s Disease
+OPD Timing: Monday to Thursday, 2:00 PM – 5:00 PM
+Experience: 14 years
+
+6. Dr. Sofia Müller
+Specialization: Gynecologist
+Diseases Treated: Pregnancy Care, PCOS, Menstrual Disorders, Infertility
+OPD Timing: Monday, Wednesday, Friday, 11:00 AM – 2:00 PM
+Experience: 11 years
+
+7. Dr. Rajesh Kumar
+Specialization: Pulmonologist
+Diseases Treated: Asthma, COPD, Respiratory Infections, Tuberculosis
+OPD Timing: Monday to Saturday, 1:00 PM – 4:00 PM
+Experience: 13 years
+
+8. Dr. Neha Sharma
+Specialization: Dermatologist
+Diseases Treated: Skin Allergy, Acne, Psoriasis, Eczema
+OPD Timing: Tuesday to Friday, 4:00 PM – 7:00 PM
+Experience: 9 years
+
+9. Dr. James Anderson
+Specialization: Gastroenterologist
+Diseases Treated: Gastritis, Acid Reflux, IBS, Liver Disorders
+OPD Timing: Monday, Wednesday, Friday, 9:00 AM – 12:00 PM
+Experience: 16 years

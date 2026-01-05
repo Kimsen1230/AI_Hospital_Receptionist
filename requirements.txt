@@ -1,0 +1,9 @@
+streamlit>=1.32.0
+python-dotenv>=1.0.1
+
+openai>=1.12.0
+
+llama-index>=0.14.0
+llama-index-llms-openai>=0.3.0
+llama-index-embeddings-openai>=0.3.0
+llama-index-readers-file>=0.3.0

@@ -1,0 +1,107 @@
+Diabetes Type 1:
+
+Dr. Sarah Williams
+
+Diabetes Type 2:
+
+Dr. Sarah Williams
+
+Dr. Ahmed Al-Farsi
+
+Heart Disease:
+
+Dr. Michael Chen
+
+Hypertension:
+
+Dr. Michael Chen
+
+Dr. Ahmed Al-Farsi
+
+Arrhythmia:
+
+Dr. Michael Chen
+
+Knee Pain:
+
+Dr. Emma Rodriguez
+
+Arthritis:
+
+Dr. Emma Rodriguez
+
+Sports Injuries:
+
+Dr. Emma Rodriguez
+
+Migraine:
+
+Dr. Daniel Thompson
+
+Epilepsy:
+
+Dr. Daniel Thompson
+
+Stroke:
+
+Dr. Daniel Thompson
+
+Parkinson’s Disease:
+
+Dr. Daniel Thompson
+
+Pregnancy Care:
+
+Dr. Sofia Müller
+
+PCOS:
+
+Dr. Sofia Müller
+
+Menstrual Disorders:
+
+Dr. Sofia Müller
+
+Infertility:
+
+Dr. Sofia Müller
+
+Asthma:
+
+Dr. Rajesh Kumar
+
+COPD:
+
+Dr. Rajesh Kumar
+
+Tuberculosis:
+
+Dr. Rajesh Kumar
+
+Skin Allergy:
+
+Dr. Neha Sharma
+
+Acne:
+
+Dr. Neha Sharma
+
+Psoriasis:
+
+Dr. Neha Sharma
+
+Gastritis:
+
+Dr. James Anderson
+
+Acid Reflux:
+
+Dr. James Anderson
+
+IBS:
+
+Dr. James Anderson
+
+Liver Disorders:
+
+Dr. James Anderson
